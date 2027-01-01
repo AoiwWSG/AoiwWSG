@@ -1,11 +1,37 @@
+<div align="center">
+
 # Aoiw
 
-iOS developer. Jailbreak tweaks, IPA tools, and experiments on iOS 27.
+**iOS developer · jailbreak tweaks · IPA tools**
+
+Building and testing on iPhone 11 · iOS 27
+
+</div>
+
+---
 
 ## Projects
 
-- [aoiw-jinsb-source](https://github.com/AoiwWSG/aoiw-jinsb-source) — tweak source for jinsb: Snowfall, DockAlpha, LabelAlpha. Add it in jinsb → Sources → + : https://aoiwwsg.github.io/aoiw-jinsb-source/
+| Project | What it is |
+|---|---|
+| [**aoiw-ui-source**](https://github.com/AoiwWSG/aoiw-ui-source) | jinsb source with 52 interface-customization tweaks |
+| [**mc-launcher-shell**](https://github.com/AoiwWSG/mc-launcher-shell) | Minecraft launcher shell experiment for iOS |
+
+## Focus
+
+- iOS app development with Swift
+- Jailbreak tweak development and real-device testing
+- IPA signing and installation tools
+- Game ports and emulation experiments
 
 ## Licence
 
-My own projects are AGPL-3.0 unless stated otherwise. Keep the credit.
+My own projects are **AGPL-3.0-or-later** unless stated otherwise. Keep the credit.
+
+---
+
+<div align="center">
+
+**Aoiw** · Build real. Test real.
+
+</div>
