@@ -15,7 +15,6 @@ Building and testing on iPhone 11 · iOS 27
 | Project | What it is |
 |---|---|
 | [**aoiw-ui-source**](https://github.com/AoiwWSG/aoiw-ui-source) | jinsb source with 52 interface-customization tweaks |
-| [**mc-launcher-shell**](https://github.com/AoiwWSG/mc-launcher-shell) | Minecraft launcher shell experiment for iOS |
 
 ## Focus
 
