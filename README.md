@@ -1,36 +1,11 @@
-<div align="center">
-
 # Aoiw
 
-**iOS developer · jailbreak tweaks · IPA tools**
-
-Building and testing on iPhone 11 · iOS 27
-
-</div>
-
----
+iOS tweaks, IPA tools, experiments. Testing on iPhone 11, iOS 27.
 
 ## Projects
 
-| Project | What it is |
-|---|---|
-| [**aoiw-ui-source**](https://github.com/AoiwWSG/aoiw-ui-source) | jinsb source with 52 interface-customization tweaks |
-
-## Focus
-
-- iOS app development with Swift
-- Jailbreak tweak development and real-device testing
-- IPA signing and installation tools
-- Game ports and emulation experiments
+- [aoiw-ui-source](https://github.com/AoiwWSG/aoiw-ui-source) — jinsb source, 52 interface tweaks
 
 ## Licence
 
-My own projects are **AGPL-3.0-or-later** unless stated otherwise. Keep the credit.
-
----
-
-<div align="center">
-
-**Aoiw** · Build real. Test real.
-
-</div>
+Own projects: AGPL-3.0-or-later unless stated otherwise. Keep the credit.
